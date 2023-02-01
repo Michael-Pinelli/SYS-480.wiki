@@ -9,7 +9,7 @@
 * F2 > Enter Password > "Configure Management Network" > "Network Adapters" > Deselect "Disconnected" > Select "Connected" > "OK" > Esc > Yes to apply changes
 * Can now browse to ESXi IP
 
-## Added to [ESXi Install](https://github.com/Michael-Pinelli/SEC-480/wiki/ESXi-Install)
+## Added to [ISOs and Networking](https://github.com/Michael-Pinelli/SEC-480/wiki/ISOs-and-Networking)
 ### Create Datastore
 * In ESXi > Left Panel > Storage > New Datastore 
 * Create new VMFS datastore > Name datastore and select drive > Next > Finish
