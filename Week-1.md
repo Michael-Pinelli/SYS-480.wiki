@@ -1,5 +1,5 @@
 # Week 1
-## Added to [Milestone 1](https://github.com/Michael-Pinelli/SEC-480/wiki/Milestone-1)
+## Added to [ESXi Install](https://github.com/Michael-Pinelli/SEC-480/wiki/ESXi-Install)
 ### ESXi Install
 
 * Go "Remote Control" > "IKVM/HTML 5"
