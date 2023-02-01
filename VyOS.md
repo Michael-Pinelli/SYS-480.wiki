@@ -5,7 +5,6 @@
 * This is all in config mode
 
 ## Deleting current hw-id
-* Once installed and logged in
 
 `delete interfaces ethernet eth0 hw-id`
 
