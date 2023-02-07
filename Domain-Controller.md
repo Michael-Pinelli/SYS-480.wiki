@@ -1,4 +1,4 @@
-#Domain Controller
+# Domain Controller
 * All of the following commands are meant to be used in PowerShell
 
 ## Install ADDS
