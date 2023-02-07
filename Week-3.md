@@ -1,6 +1,6 @@
 # Week 3
 
-## Added to Domain Controller
+## Added to [Domain Controller](https://github.com/Michael-Pinelli/SEC-480/wiki/Domain-Controller)
 * All of the following commands are meant to be used in PowerShell
 
 ### Install ADDS
