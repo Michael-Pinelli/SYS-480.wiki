@@ -25,3 +25,9 @@
 
 `Enable-NetFirewallRule -DisplayGroup "Remote Desktop"`
 
+## Install ADCS
+
+`Install-WindowsFeature ADCS-Cert-Authority -IncludeManagementTools`
+
+`Install-ADcsCertificationAuthority –Credential (Get-Credential) -CAType EnterpriseRootCA –CACommonName “example” –CryptoProviderName “RSA#Microsoft Software Key Storage Provider” -KeyLength 2048`
+
