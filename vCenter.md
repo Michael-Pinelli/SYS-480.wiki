@@ -1,4 +1,4 @@
-#vCenter
+# vCenter
 
 ## Joining Active Directory
 * Go to administration > Under single sign on > Configuration > Select identity sources > Active Directory Domain > Join AD
