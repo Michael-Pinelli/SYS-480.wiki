@@ -1,6 +1,6 @@
-| Week # | Milestone #|
+| Milestone | Documentation | Videos
 | --- | --- |
-| [Week 1](https://github.com/Michael-Pinelli/SEC-480/wiki/Week-1) | --- |
-| [Week 2](https://github.com/Michael-Pinelli/SEC-480/wiki/Week-2) | Milestone 1 [[ESXi Install](https://github.com/Michael-Pinelli/SEC-480/wiki/ESXi-Install)][[ISOs and Networking](https://github.com/Michael-Pinelli/SEC-480/wiki/ISOs-and-Networking)][[VyOS](https://github.com/Michael-Pinelli/SEC-480/wiki/VyOS)][[Video](https://drive.google.com/file/d/1E_xMwY7LbarRHHfwV6e6OUhJuG2-U363/view?usp=sharing)]|
-| [Week 3](https://github.com/Michael-Pinelli/SEC-480/wiki/Week-3) | Milestone 2 & 3 [[Domain Controller](https://github.com/Michael-Pinelli/SEC-480/wiki/Domain-Controller)] [[Video Milestone 2](https://drive.google.com/file/d/1z9gTlvcMaGq440U4VLazuubsAfuIGX1_/view?usp=share_link)] [[Video Milestone 3](https://drive.google.com/file/d/1o2pynpOO7rC6qNuJQ88YB-LaUKliCtew/view?usp=share_link)] |
-| [Week 4]() | |
+| Milestone 1 | [[ESXi Install](https://github.com/Michael-Pinelli/SEC-480/wiki/ESXi-Install)][[ISOs and Networking](https://github.com/Michael-Pinelli/SEC-480/wiki/ISOs-and-Networking)][[VyOS](https://github.com/Michael-Pinelli/SEC-480/wiki/VyOS)] | [[Video](https://drive.google.com/file/d/1E_xMwY7LbarRHHfwV6e6OUhJuG2-U363/view?usp=sharing)] |
+| Milestone 2 | [[Domain Controller](https://github.com/Michael-Pinelli/SEC-480/wiki/Domain-Controller)] | [[Video](https://drive.google.com/file/d/1z9gTlvcMaGq440U4VLazuubsAfuIGX1_/view?usp=share_link)] |
+| Milestone 3  | --- | [[Video](https://drive.google.com/file/d/1o2pynpOO7rC6qNuJQ88YB-LaUKliCtew/view?usp=share_link)] |
+| Milestone 4 |  [[Domain Controller](https://github.com/Michael-Pinelli/SEC-480/wiki/Domain-Controller)] [[Domain Controller](https://github.com/Michael-Pinelli/SEC-480/wiki/Domain-Controller)] |  |
