@@ -49,7 +49,7 @@ host_key_checking = false
 
 `$vmhost = Get-VMHost -Name "NAME"`
 
-`$ds = Get-DataStore -Name "datastore1-super13"`
+`$ds = Get-DataStore -Name "datastore2 -super13"`
 * Create linked clone
 
 `$linkedClone = "{0}.linked" -f $vm.name`
