@@ -13,3 +13,6 @@
 * Make sure to add tour -adm account to this group
 * Within ServiceAccounts make a new user with a non-expiring password for vcenterldap
 ![image](https://user-images.githubusercontent.com/71085832/218883729-aa82b2b6-e7fd-4f3e-9430-3a6d3a0dfb67.png)
+
+## Installing Certificate Authority
+* Install 
