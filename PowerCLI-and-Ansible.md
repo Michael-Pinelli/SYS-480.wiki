@@ -36,4 +36,4 @@ host_key_checking = false
 ### Connecting to vcenter
 `$vcenter='vcenter.DOMAIN_NAME.local`
 
-`Connect-VIServer -Server $vcenter'
+`Connect-VIServer -Server $vcenter`
