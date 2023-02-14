@@ -1,0 +1,36 @@
+# PowerCLI and Ansible
+
+## Install Ansible and Powershell
+`sudo apt install sshpass python3-paramiko git -y`
+
+`sudo apt-add-repository ppa:ansible/ansible -y`
+
+`sudo apt update -y`
+
+`sudo apt install ansible -y`
+* Edit the /etc/ansible/ansible.cfg and add
+```
+[defaults]
+host_key_checking = false
+```
+* If you do not have the snap package installed, install it via `sudo apt-get install snap snapd -y`
+
+`sudo snap install powershell --classic`
+* To access powershell enter the following command: `pwsh`
+
+## Installing PowerCLI
+* All of the following commands are meant to be used in a powershell shell
+
+`Install-Module VMware.PowerCLI -Scope CurrentUser`
+
+`Set-PowerCLIConfiguration -InvalidCertificateAction Ignore`
+
+* To get rid of the message to join VMware CEIP enter: `Set-PowerCLIConfiguration -Scope User -ParticipateInCEIP $false`
+
+## Using Power CLI
+* All of the following commands are meant to be used in a powershell shell
+
+### Connecting to vcenter
+`$vcenter='vcenter.DOMAIN_NAME.local`
+
+`Connect-VIServer -Server $vcenter'
