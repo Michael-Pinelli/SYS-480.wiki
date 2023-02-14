@@ -34,6 +34,6 @@ host_key_checking = false
 * All of the following commands are meant to be used in a powershell shell
 
 ### Connecting to vcenter
-`$vcenter='vcenter.DOMAIN_NAME.local`
+`$vcenter="vcenter.DOMAIN_NAME.local"`
 
 `Connect-VIServer -Server $vcenter`
