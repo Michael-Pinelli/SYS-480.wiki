@@ -48,3 +48,9 @@ host_key_checking = false
 `$snapshot = Get-Snapshot -VM $vm -Name "Base"`
 
 `$vmhost = Get-VMHost -Name "NAME"`
+
+`$ds = Get-DataStore -Name "datastore1-super13"`
+* Create linked clone
+
+`$linkedClone = "{0}.linked" -f $vm.name`
+
