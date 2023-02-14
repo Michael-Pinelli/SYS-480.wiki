@@ -54,3 +54,10 @@ host_key_checking = false
 
 `$linkedClone = "{0}.linked" -f $vm.name`
 
+`$linkedvm = New-VM -LinkedClone -Name $linkedClone -VM $vm -ReferenceSnapshot $snapshot -VMHost $vmhost -Datastore $ds`
+
+`$newVM = New-VM -Name "server.2019.gui.base" -VM $linkedvm -VMHost $vmhost -Datastore $ds`
+
+`$newVM | New-Snapshot -Name "Base"`
+
+`$linkedVM | Remove-VM`
