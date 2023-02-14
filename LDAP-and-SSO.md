@@ -50,3 +50,11 @@
 
 ![image](https://user-images.githubusercontent.com/71085832/218885485-79446a59-260c-43ec-9518-39c1e6de3b9d.png)
 
+### Adding a vCenter admin group
+* Go to Administration > Single Sign On > Users and Groups > Select Groups > Select Edit
+
+![image](https://user-images.githubusercontent.com/71085832/218885910-cfaeda09-e8e5-4956-9eea-db14310a1886.png)
+
+* Search for your vcenter-admins group with your domain selected
+
+![image](https://user-images.githubusercontent.com/71085832/218886136-eda76f88-ce12-47c7-94db-79dfb2a7fa65.png)
