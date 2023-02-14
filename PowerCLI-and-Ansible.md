@@ -37,3 +37,14 @@ host_key_checking = false
 `$vcenter="vcenter.DOMAIN_NAME.local"`
 
 `Connect-VIServer -Server $vcenter`
+
+### Creating Base VMs
+* List Vms
+
+`Get-VM`
+
+`$vm = Get-VM -Name dc1`
+
+`$snapshot = Get-Snapshot -VM $vm -Name "Base"`
+
+`$vmhost = Get-VMHost -Name "NAME"`
