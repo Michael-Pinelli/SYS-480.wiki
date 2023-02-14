@@ -13,7 +13,7 @@
 [defaults]
 host_key_checking = false
 ```
-* If you do not have the snap package installed, install it via `sudo apt-get install snap snapd -y`
+* If you do not have the snap package installed, install it via: `sudo apt-get install snap snapd -y`
 
 `sudo snap install powershell --classic`
 * To access powershell enter the following command: `pwsh`
