@@ -22,10 +22,13 @@ host_key_checking = false
 * All of the following commands are meant to be used in a powershell shell
 
 `Install-Module VMware.PowerCLI -Scope CurrentUser`
+* Select Yes to all
 
 `Set-PowerCLIConfiguration -InvalidCertificateAction Ignore`
+* Select Yes to all
 
 * To get rid of the message to join VMware CEIP enter: `Set-PowerCLIConfiguration -Scope User -ParticipateInCEIP $false`
+* Select Yes to all
 
 ## Using Power CLI
 * All of the following commands are meant to be used in a powershell shell
