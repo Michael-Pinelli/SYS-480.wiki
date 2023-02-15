@@ -57,6 +57,7 @@ echo "remove git repo and then issue a shutdown - h now"
 * Run the following script:
 ```
 function createlinkedclone() {
+createlinkedclone
 Get-VM
 $cvm = Read-Host -Prompt "Please enter the VM you want to clone (name):"
 $vm = Get-VM -Name $cvm
