@@ -51,3 +51,18 @@ echo > /etc/machine-id
 echo "remove git repo and then issue a shutdown - h now"
 ```
 * Shutdown, remove CD and take base snapshot
+
+## VM via Script
+* Connect to vCenter
+* Run the following script:
+```
+function createlinkedclone() {
+$cvm = Read-Host -Prompt "Please enter the VM you want to clone (name):"
+$vm = $var | Where Object {$_.Name -eq $cvm} | Select-Object -First 1
+$vmhost = Get-VHost -Name "192.168.7.23"
+$snapshot = Get-Snapshot -VM $vm -Name "Base"
+$linkedClone = Read-Host -Prompt "Please enter the new vms name:"
+$linkedVM = New-VM -LinkedClone -Name $linkedClone -VM $vm -ReferenceSnapshot $snapshot -VMHost $vmhost -Datastore $ds
+$linkedVM | Get-NetworkAdapter | Set-NetworkAdapter -NetworkName Read-Host -Prompt "Please enter the network you want the new VM to be on:"
+}
+```
