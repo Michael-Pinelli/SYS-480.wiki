@@ -58,26 +58,54 @@ echo "remove git repo and then issue a shutdown - h now"
 * Run the following script:
 ```
 function connectvCenter() {
-$serv = "vcenter.pinelli.local"
-$usr = "michael.pinelli-adm"
-$pass = Read-Host -Prompt "Please enter your Password" –AsSecureString
-Connect-VIServer -Server $serv -User $usr -Password $pass
-
-createlinkedclone
+    $serv = "vcenter.pinelli.local"
+    $usr = "michael.pinelli-adm"
+    $pass = Read-Host -Prompt "Please enter your Password" –AsSecureString
+    Connect-VIServer -Server $serv -User $usr -Password $pass
+    
+options
 }
 
+function options() {
+    $option = Read-Host -Prompt "Would you like to create a base vm or a linked clone (base/linked)"
+    if ($option -eq "base" -or $option -eq "Base") {
+        createbasevm
+    }elseif ($option -eq "linked" -or $option -eq "Linked"){
+        createlinkedclone
+    }else {
+        Write-Host "Invalid selection, choose again!"
+        options
+    }
+}
+
+function base() {
+    Get-VM
+    $cvm = Read-Host -Prompt "Please enter the VM you want to clone (name)"
+    $vm = Get-VM -Name $cvm
+    $vmhost = Get-VMHost -Name "192.168.7.23"
+    $ds = Get-DataStore -Name "datastore2 -super13"
+    $snapshot = Get-Snapshot -VM $vm -Name "Base"
+    $vm_name = Read-Host -Prompt "Please enter the new VM's name"
+    $linkedVM = New-VM -LinkedClone -Name $linkedClone -VM $vm -ReferenceSnapshot $snapshot -VMHost $vmhost -Datastore $ds
+    $new_vm = New-VM -Name $vm_name -VM $linkedVM -VMHost $vmhost -Datastore $ds
+    $new_vm | New-Snapshot -Name "Base"
+    $linkedVM | Remove-VM
+    Get-VM
+}
+    
 function createlinkedclone() {
-Get-VM
-$cvm = Read-Host -Prompt "Please enter the VM you want to clone (name)"
-$vm = Get-VM -Name $cvm
-$vmhost = Get-VMHost -Name "192.168.7.23"
-$ds = Get-DataStore -Name "datastore2 -super13"
-$snapshot = Get-Snapshot -VM $vm -Name "Base"
-$linkedClone = Read-Host -Prompt "Please enter the new vms name"
-$linkedVM = New-VM -LinkedClone -Name $linkedClone -VM $vm -ReferenceSnapshot $snapshot -VMHost $vmhost -Datastore $ds
-$net_vm = Read-Host -Prompt "Please enter the network you want the new VM to be on"
-$linkedVM | Get-NetworkAdapter | Set-NetworkAdapter -NetworkName $net_vm
+    Get-VM
+    $cvm = Read-Host -Prompt "Please enter the VM you want to clone (name)"
+    $vm = Get-VM -Name $cvm
+    $vmhost = Get-VMHost -Name "192.168.7.23"
+    $ds = Get-DataStore -Name "datastore2 -super13"
+    $snapshot = Get-Snapshot -VM $vm -Name "Base"
+    $linkedClone = Read-Host -Prompt "Please enter the new VM's name"
+    $linkedVM = New-VM -LinkedClone -Name $linkedClone -VM $vm -ReferenceSnapshot $snapshot -VMHost $vmhost -Datastore $ds
+    $net_vm = Read-Host -Prompt "Please enter the network you want the new VM to be on"
+    $linkedVM | Get-NetworkAdapter | Set-NetworkAdapter -NetworkName $net_vm
+    Get-VM
 }
-
+    
 connectvCenter
 ```
