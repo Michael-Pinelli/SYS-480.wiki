@@ -50,3 +50,4 @@ echo > /etc/machine-id
 
 echo "remove git repo and then issue a shutdown - h now"
 ```
+* Shutdown, remove CD and take base snapshot
