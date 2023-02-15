@@ -85,6 +85,7 @@ function base() {
     $vmhost = Get-VMHost -Name "192.168.7.23"
     $ds = Get-DataStore -Name "datastore2 -super13"
     $snapshot = Get-Snapshot -VM $vm -Name "Base"
+    $linkedClone = "{0}.linked" -f $vm.Name
     $vm_name = Read-Host -Prompt "Please enter the new VM's name"
     $linkedVM = New-VM -LinkedClone -Name $linkedClone -VM $vm -ReferenceSnapshot $snapshot -VMHost $vmhost -Datastore $ds
     $new_vm = New-VM -Name $vm_name -VM $linkedVM -VMHost $vmhost -Datastore $ds
