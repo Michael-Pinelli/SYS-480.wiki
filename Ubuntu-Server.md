@@ -56,18 +56,27 @@ echo "remove git repo and then issue a shutdown - h now"
 * Connect to vCenter
 * Run the following script:
 ```
+function connectvCenter() {
+$serv = "vcenter.pinelli.local"
+$usr = "michael.pinelli-adm"
+$pass = Read-Host -Prompt "Please enter your Password" –AsSecureString
+Connect-VIServer -Server $serv -User $usr -Password $pass
+
+createlinkedclone
+}
+
 function createlinkedclone() {
 Get-VM
-$cvm = Read-Host -Prompt "Please enter the VM you want to clone (name):"
+$cvm = Read-Host -Prompt "Please enter the VM you want to clone (name)"
 $vm = Get-VM -Name $cvm
 $vmhost = Get-VHost -Name "192.168.7.23"
 $ds = Get-DataStore -Name "datastore2 -super13"
 $snapshot = Get-Snapshot -VM $vm -Name "Base"
-$linkedClone = Read-Host -Prompt "Please enter the new vms name:"
+$linkedClone = Read-Host -Prompt "Please enter the new vms name"
 $linkedVM = New-VM -LinkedClone -Name $linkedClone -VM $vm -ReferenceSnapshot $snapshot -VMHost $vmhost -Datastore $ds
-$net_vm = Read-Host -Prompt "Please enter the network you want the new VM to be on:"
+$net_vm = Read-Host -Prompt "Please enter the network you want the new VM to be on"
 $linkedVM | Get-NetworkAdapter | Set-NetworkAdapter -NetworkName $net_vm
 }
 
-createlinkedclone
+connectvCenter
 ```
