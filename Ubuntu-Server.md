@@ -57,7 +57,6 @@ echo "remove git repo and then issue a shutdown - h now"
 * Run the following script:
 ```
 function createlinkedclone() {
-createlinkedclone
 Get-VM
 $cvm = Read-Host -Prompt "Please enter the VM you want to clone (name):"
 $vm = Get-VM -Name $cvm
@@ -69,4 +68,6 @@ $linkedVM = New-VM -LinkedClone -Name $linkedClone -VM $vm -ReferenceSnapshot $s
 $net_vm = Read-Host -Prompt "Please enter the network you want the new VM to be on:"
 $linkedVM | Get-NetworkAdapter | Set-NetworkAdapter -NetworkName $net_vm
 }
+
+createlinkedclone
 ```
