@@ -78,7 +78,7 @@ function options() {
     }
 }
 
-function base() {
+function createbasevm() {
     Get-VM
     $cvm = Read-Host -Prompt "Please enter the VM you want to clone (name)"
     $vm = Get-VM -Name $cvm
