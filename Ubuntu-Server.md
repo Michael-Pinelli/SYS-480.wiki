@@ -61,6 +61,7 @@ Get-VM
 $cvm = Read-Host -Prompt "Please enter the VM you want to clone (name):"
 $vm = Get-VM -Name $cvm
 $vmhost = Get-VHost -Name "192.168.7.23"
+$ds = Get-DataStore -Name "datastore2 -super13"
 $snapshot = Get-Snapshot -VM $vm -Name "Base"
 $linkedClone = Read-Host -Prompt "Please enter the new vms name:"
 $linkedVM = New-VM -LinkedClone -Name $linkedClone -VM $vm -ReferenceSnapshot $snapshot -VMHost $vmhost -Datastore $ds
