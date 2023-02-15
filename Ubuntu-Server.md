@@ -15,6 +15,7 @@ sudo sysctl -w net.ipv6.conf.default.disable_ipv6=1
 sudo sysctl -w net.ipv6.conf.lo.disable_ipv6=1
 ```
 * Execute the following script:
+> * If you cannot run script: `sudo chmod u+x SCRIPT_LOCATION`
 ```
 #!/bin/sh
 #script to prepare ubuntu desktop vm for cloning
