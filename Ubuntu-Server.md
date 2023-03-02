@@ -60,7 +60,7 @@ echo "remove git repo and then issue a shutdown - h now"
 function connectvCenter() {
     $serv = "vcenter.pinelli.local"
     $usr = "michael.pinelli-adm"
-    $pass = Read-Host -Prompt "Please enter your Password" –AsSecureString
+    $pass = Read-Host -AsSecureString -Prompt "Please enter your Password" | ConvertFrom-SecureString -AsPlainText
     Connect-VIServer -Server $serv -User $usr -Password $pass
     
 options
